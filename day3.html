@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>FORM</h1>
+    <form action="" >
+        <label for=" name">Name:</label>
+        <input id = "name" type="text" placeholder = "enter ur username" required>
+        <br>
+        <br>
+        <label for="password">Password:</label>
+        <input id="password" type="password" placeholder = "enter ur password" required>
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder = "enter ur email" required>
+        <br>
+        <br>
+        <label for="date">Date:</label>
+        <input id="date" type="date" required>
+        <br>
+        <br>
+        <label for = "color">Time slot:</label>
+        <input type = "datetime-local" id = "time" required>
+        <br>
+        <br>
+        <label for ="">Submit Portfolio</label>
+        <input type = "url" placeholder = "enter portfolio url" >
+        <br>
+        <br>
+        <label for ="">Upload Resume</label>
+        <input type = "file" accept = ".pdf,.doc,.docx">
+        <br>    
+        <br>
+        <label for = "" >enter quantity</label>
+        <input type = "number" placeholder = "enter quantity" min = "1" max = "10" >
+        <br>    
+        <br>
+        <label for = "">enter range</label>
+        <input type = "range" min = "1" max = "10"> 
+        <br>
+        <br>    
+        <label for = "">enter search</label>
+        <input type = "search" placeholder = "search here">
+        <br>
+        <br>
+        <label for = "">enter month</label>
+        <input type = "month">
+        <br>    
+        <br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <br>
+    <form action="">    
+        <div> Select Your stack</div>
+        <br>
+        <input type="radio" id = "frontend" name="stack" value="frontend
+        <input type= "radio" id = "python" name="stack" value="frontend">
+        <label for="python">Python Fullstack</label>
+        <br>
+        <input type="radio" id = "java" name="stack" value="backend">
+        <label for="java">Java Fullstack</label>
+        <br>
+        <input type="radio" id = "mern" name="stack" value="backend">
+        <label for="mern">MERN Fullstack</label>
+        <br>
+        <br>
+        <div>Choose your Skills</div>
+        <br>
+        <input type="checkbox" id = "html" name="skills" value="html">
+        <label for="html">HTML</label>
+        <br>
+        <input type="checkbox" id = "css" name="skills" value="css">
+        <label for="css">CSS</label>
+        <br>
+        <input type="checkbox" id = "js" name="skills" value="js">
+        <label for="js">JavaScript</label>
+        <br>
+        <input type="checkbox" id = "python" name="skills" value="python">
+        <label for="python">Python</label>
+        <br>
+        <br>
+        
+
+        <label for = "education">Education</label>
+        <select id = "education" name = "education">
+            <option value = "highschool">High School</option>
+            <option value = "bachelor">Bachelor's Degree</option>
+            <option value = "master">Master's Degree</option>
+            <option value = "phd">PhD</option>
+        </select>
+        <textarea name = "message" placeholder = "enter your message" rows = "5" cols = "30"></textarea>
+        <br>
+        <button type = "submit">Submit</button>
+    </form>
+           
+</body>
+</html>
